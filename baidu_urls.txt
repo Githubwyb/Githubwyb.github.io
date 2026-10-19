@@ -1,4 +1,5 @@
 https://githubwyb.github.io/blogs/2025-10-31-go-microservice-project/
+https://githubwyb.github.io/blogs/2025-09-20-rabbitmq/
 https://githubwyb.github.io/blogs/2025-09-18-software-project/
 https://githubwyb.github.io/blogs/2025-05-17-gpt-llm/
 https://githubwyb.github.io/blogs/2025-03-11-single-vs-multi-process/
