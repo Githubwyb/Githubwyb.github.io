@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://Githubwyb.github.io/blogs/2020-11-13-docker/</loc>
-    <lastmod>2026-10-19</lastmod>
-  </url>
-  <url>
-    <loc>https://Githubwyb.github.io/blogs/2025-09-20-rabbitmq/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://Githubwyb.github.io/blogs/2018-07-27-ubuntuStudy/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://Githubwyb.github.io/blogs/2025-09-20-rabbitmq/</loc>
     <lastmod>2026-10-19</lastmod>
   </url>
   <url>
@@ -125,11 +125,11 @@
     <lastmod>2025-04-21</lastmod>
   </url>
   <url>
-    <loc>https://Githubwyb.github.io/blogs/2021-10-18-sql/</loc>
+    <loc>https://Githubwyb.github.io/blogs/2021-07-28-openssl/</loc>
     <lastmod>2025-04-21</lastmod>
   </url>
   <url>
-    <loc>https://Githubwyb.github.io/blogs/2021-07-28-openssl/</loc>
+    <loc>https://Githubwyb.github.io/blogs/2021-10-18-sql/</loc>
     <lastmod>2025-04-21</lastmod>
   </url>
   <url>
@@ -441,11 +441,11 @@
     <lastmod>2023-11-13</lastmod>
   </url>
   <url>
-    <loc>https://Githubwyb.github.io/blogs/2018-12-05-htmlNotes/</loc>
+    <loc>https://Githubwyb.github.io/blogs/2018-11-29-deepinNotes/</loc>
     <lastmod>2023-11-13</lastmod>
   </url>
   <url>
-    <loc>https://Githubwyb.github.io/blogs/2018-11-29-deepinNotes/</loc>
+    <loc>https://Githubwyb.github.io/blogs/2018-12-05-htmlNotes/</loc>
     <lastmod>2023-11-13</lastmod>
   </url>
   <url>
